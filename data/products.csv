@@ -1,0 +1,15 @@
+product_id,product_name,category,unit_price,supplier
+PROD-001,Laptop,Electronics,899.0,Northwind
+PROD-002,Monitor,Electronics,219.0,Acme
+PROD-003,Headphones,Electronics,129.0,Acme
+PROD-004,Desk Lamp,Home,34.5,Kessler
+PROD-005,Cushion,Home,18.0,Northwind
+PROD-006,Kettle,Home,42.0,Northwind
+PROD-007,T-Shirt,Apparel,16.0,Kessler
+PROD-008,Jacket,Apparel,89.0,Kessler
+PROD-009,Trainers,Apparel,74.0,Acme
+PROD-010,Coffee Beans,Grocery,11.5,Acme
+PROD-011,Olive Oil,Grocery,8.75,Kessler
+PROD-012,Yoga Mat,Sports,29.0,Kessler
+PROD-013,Dumbbells,Sports,64.0,Northwind
+PROD-014,Bike Helmet,Sports,48.0,Acme
